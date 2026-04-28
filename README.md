@@ -1,3 +1,8 @@
+<!-- ghmig:moved -->
+> **This repository has moved to [https://git.navicore.tech/navicore/zim-sequencer](https://git.navicore.tech/navicore/zim-sequencer).**
+>
+> The GitHub copy is archived and no longer maintained.
+
 # 🎛️ Zim Sequencer
 
 **Zim** is a text-based musical calculator and sequencer designed for modular synthesists and experimental musicians. Write music as mathematical expressions, hear harmonic relationships instantly, and explore microtonal spaces - all from your text editor.
